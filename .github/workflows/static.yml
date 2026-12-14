@@ -29,13 +29,6 @@ jobs:
       with:
         fetch-depth: 0
 
-    - name: Get blog
-      env:
-        GH_TOKEN: ${{ secrets.BLOG_FETCH_TOKEN }}
-      run: |
-        gh repo clone kolin63/blog .blog
-        cp -r .blog/blog blog
-
     - name: Generate the sitemap
       id: sitemap
       uses: cicirello/generate-sitemap@v1.10.4
