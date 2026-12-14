@@ -156,25 +156,28 @@ div.footer {
   margin: 0;
 }
 
-div.footer > a {
-  color: black;
-  text-decoration: none;
-}
-
-div.footer > a > table {
+div.footer > table {
   margin-left: auto;
   margin-right: auto;
 }
 
-div.footer > a > table > tbody > tr > td > img {
+div.footer > table > tbody > tr > td {
   margin: 0;
   height: 100%;
+  min-width: 1em;
+  padding-left: calc(var(--mobile) * var(--mobile) * 2px);
+  padding-right: calc(var(--mobile) * var(--mobile) * 2px);
+}
+
+div.footer > table > tbody > tr > td > a > img {
+  margin: 0;
+  width: 1em;
   object-fit: cover;
   filter: drop-shadow(gray 1px 1px 2px) grayscale(100%);
   transition: filter 0.05s;
 }
 
-div.footer > a:hover > table > tbody > tr > td > img {
+div.footer > table > tbody > tr > td > a > img:hover {
   filter: drop-shadow(gray 1px 1px 2px) grayscale(0%);
   transition: filter 0.05s;
 }
