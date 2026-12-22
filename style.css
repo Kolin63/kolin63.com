@@ -174,12 +174,12 @@ div.footer > table > tbody > tr > td > a > img {
   width: 1em;
   object-fit: cover;
   filter: drop-shadow(gray 1px 1px 2px) grayscale(100%);
-  transition: filter 0.05s;
+  transition: filter 0.5s;
 }
 
-div.footer > table > tbody > tr > td > a > img:hover {
+div.footer:hover > table > tbody > tr > td > a > img {
   filter: drop-shadow(gray 1px 1px 2px) grayscale(0%);
-  transition: filter 0.05s;
+  transition: filter 0.3s;
 }
 
 @media screen and (orientation: portrait) {
